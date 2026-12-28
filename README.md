@@ -7,6 +7,9 @@ node health, ZFS pools and storages, every VM/LXC with its containers and servic
 The card has no visual editor. It only reads entities that you list in its YAML config.
 UI text and number formats are in German.
 
+The layout follows the browser window width: one page above 1200 px, a topology list with
+a detail pane on tablets (601-1200 px), and four tabs with a bottom bar on phones (up to 600 px).
+
 ## Requirements
 
 - A Proxmox VE integration for node, guest and storage sensors

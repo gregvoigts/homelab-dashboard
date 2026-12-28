@@ -25,6 +25,8 @@ To try a change, copy the file to `/config/www/` in Home Assistant and register 
 
 `_render()` first builds view models (node, pools, guests with their items), collecting KPI counters and `alerts` along the way, then replaces the entire `shadowRoot.innerHTML`.
 
+`_layout()` picks one of three templates from the window width (`PHONE`, `TABLET` media queries): the desktop template inside `_render()`, `_tabletHtml()` or `_phoneHtml()`. Clicks in the small layouts go through `data-act="kind:value"` to `_act()`, which changes `_sel`, `_tab` or `_filter` and re-renders.
+
 Consequences to keep in mind:
 
 - The entity regex matches only `sensor.*` and `binary_sensor.*`. An entity from another domain can be read but will not trigger a re-render.
